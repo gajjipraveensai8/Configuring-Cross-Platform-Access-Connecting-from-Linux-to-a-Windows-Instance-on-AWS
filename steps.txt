@@ -1,0 +1,9 @@
+1. Login to AWS
+2. Go to EC2
+3. Launch Windows Instance
+4. Choose t2.micro
+5. Create key pair (.pem)
+6. Allow RDP (3389)
+7. Launch instance
+8. Get password
+9. Connect using RDP from Linux
